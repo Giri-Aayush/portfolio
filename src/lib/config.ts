@@ -5,7 +5,7 @@
 export const config = {
   // Personal
   name: "Aayush Giri",
-  role: "Senior Developer Relations Engineer",
+  role: "Forward Deployed Engineer",
   github: "Giri-Aayush",
 
   // Manually tracked stats
@@ -20,11 +20,19 @@ export const config = {
   // Experience
   experience: [
     {
-      period: "MAR 2024 -PRES",
+      period: "NOV 2026 -PRES",
+      company: "SHIELDED_LABS",
+      url: "https://shieldedlabs.net/",
+      roles: [
+        { title: "Forward Deployed Engineer", period: "Nov 2026 - Present" },
+      ],
+    },
+    {
+      period: "MAR 2024 -NOV 2026",
       company: "NETHERMIND",
       url: "https://www.nethermind.io/",
       roles: [
-        { title: "Senior Developer Relations Engineer", period: "Apr 2025 - Present" },
+        { title: "Senior Developer Relations Engineer", period: "Apr 2025 - Nov 2026" },
         { title: "Developer Relations Engineer", period: "Jun 2024 - Apr 2025" },
         { title: "Research Engineer", period: "Mar 2024 - Jun 2024" },
       ],

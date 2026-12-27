@@ -13,16 +13,17 @@ const jsonLd = {
   "@type": "Person",
   name: "Aayush Giri",
   url: "https://aayush-giri.netlify.app",
-  jobTitle: "Senior Developer Relations Engineer",
+  jobTitle: "Forward Deployed Engineer",
   worksFor: {
     "@type": "Organization",
-    name: "Nethermind",
-    url: "https://www.nethermind.io/",
+    name: "Shielded Labs",
+    url: "https://shieldedlabs.net/",
   },
   sameAs: [
     "https://github.com/Giri-Aayush",
     "https://x.com/AayushStack",
     "https://www.linkedin.com/in/aayush-giri/",
+    "https://theconveniencestore.ai/about/aayush-giri",
   ],
   knowsAbout: [
     "Ethereum",

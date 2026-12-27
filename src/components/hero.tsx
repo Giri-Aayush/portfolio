@@ -114,10 +114,25 @@ export function Hero() {
                 fontSize: 16,
               }}
             >
-              Senior Developer Relations Engineer at Nethermind. 5+ years
+              Forward Deployed Engineer at Shielded Labs. 5+ years
               shipping SDKs, developer tooling, and protocol integrations
               across EVM and non-EVM chains. I close the gap between complex
               protocols and the developers building on top of them.
+            </p>
+            <p
+              className="m-0 leading-relaxed max-w-[480px]"
+              style={{ color: "var(--fg-2)", fontSize: 16 }}
+            >
+              Founder,{" "}
+              <a
+                className="underline underline-offset-4"
+                href="https://theconveniencestore.ai/about/aayush-giri"
+                target="_blank"
+                rel="noopener"
+              >
+                The Convenience Store
+              </a>
+              . Open-source apps, run yourself or hosted.
             </p>
             <div className="social-bar">
               <a

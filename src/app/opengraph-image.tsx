@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
-export const alt = "Aayush Giri — Senior Developer Relations Engineer";
+export const alt = "Aayush Giri — Forward Deployed Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -109,7 +109,7 @@ export default async function OpengraphImage() {
                 }}
               />
               <div style={{ display: "flex" }}>
-                Senior DevRel · Nethermind
+                Forward Deployed · Shielded Labs
               </div>
             </div>
           </div>

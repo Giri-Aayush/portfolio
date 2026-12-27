@@ -22,9 +22,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const siteUrl = "https://aayush-giri.netlify.app";
-const title = "Aayush Giri // Senior DevRel Engineer";
+const title = "Aayush Giri // Forward Deployed Engineer";
 const description =
-  "Senior Developer Relations Engineer at Nethermind. 5+ years shipping SDKs, developer tooling, and protocol integrations across EVM and non-EVM. 15+ talks, 3 ETHGlobal wins.";
+  "Forward Deployed Engineer at Shielded Labs. 5+ years shipping SDKs, developer tooling, and protocol integrations across EVM and non-EVM. 15+ talks, 3 ETHGlobal wins.";
 
 export const metadata: Metadata = {
   title,
@@ -41,6 +41,7 @@ export const metadata: Metadata = {
     "Zero Knowledge",
     "ZK Proofs",
     "Blockchain",
+    "Shielded Labs",
     "Nethermind",
     "Smart Contracts",
     "Solidity",
