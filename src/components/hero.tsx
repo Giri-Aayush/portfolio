@@ -123,7 +123,7 @@ export function Hero() {
               className="m-0 leading-relaxed max-w-[480px]"
               style={{ color: "var(--fg-2)", fontSize: 16 }}
             >
-              Founder,{" "}
+              Building{" "}
               <a
                 className="underline underline-offset-4"
                 href="https://theconveniencestore.ai/about/aayush-giri"
@@ -131,9 +131,7 @@ export function Hero() {
                 rel="noopener"
               >
                 The Convenience Store
-              </a>
-              . Open-source apps, run yourself or hosted.
-              Code is free. Convenience is worth paying for.
+              </a>.
             </p>
             <div className="social-bar">
               <a

@@ -19,6 +19,16 @@ const jsonLd = {
     name: "Shielded Labs",
     url: "https://shieldedlabs.net/",
   },
+  affiliation: {
+    "@type": "Organization",
+    name: "The Convenience Store",
+    url: "https://theconveniencestore.ai",
+    founder: {
+      "@type": "Person",
+      "@id": "https://theconveniencestore.ai/about/aayush-giri#person",
+      name: "Aayush Giri",
+    },
+  },
   sameAs: [
     "https://github.com/Giri-Aayush",
     "https://x.com/AayushStack",
