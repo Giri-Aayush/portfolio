@@ -120,6 +120,21 @@ export const config = {
   // Ordered by creation date, latest first
   ossProjects: [
     {
+      icon: "◉",
+      name: "Takeaway",
+      repo: "takeaway",
+      url: "https://theconveniencestore.ai/takeaway",
+      description:
+        "Meeting notes for Mac, no bot in the call. Open source, the first app from The Convenience Store.",
+      language: "Rust",
+      langColor: "#dea584",
+      stars: 0,
+      tag: "OSS",
+      mockType: "code" as const,
+      mockHeader: "Takeaway",
+      mock: "Records on your Mac\nNo bot joins the call\nTranscript and notes\nThe code is public",
+    },
+    {
       icon: "⊠",
       name: "Confidential Auction",
       repo: "solidity-to-daml-confidential-auction",

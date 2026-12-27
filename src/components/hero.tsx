@@ -133,6 +133,7 @@ export function Hero() {
                 The Convenience Store
               </a>
               . Open-source apps, run yourself or hosted.
+              Code is free. Convenience is worth paying for.
             </p>
             <div className="social-bar">
               <a

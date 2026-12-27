@@ -52,7 +52,7 @@ export function Projects() {
             return (
               <a
                 key={p.repo}
-                href={`https://github.com/${config.github}/${p.repo}`}
+                href={"url" in p ? p.url : `https://github.com/${config.github}/${p.repo}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`card card-lg spot reveal d-${Math.min(i, 3)} group p-[22px] flex flex-col cursor-pointer ${big ? "md:col-span-2" : ""}`}
